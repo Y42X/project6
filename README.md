@@ -22,10 +22,6 @@ Built as an open research instrument for **SDG 7: Affordable and Clean Energy**.
 
 ---
 
-> **New to the project?** Read the [Complete Project Guide](#complete-project-guide--how-everything-works) below — it explains how the entire system works, every module, and defines all the terms in plain language. A polished copy also ships as a PDF: [`EnergyHive-Project-Guide.pdf`](EnergyHive-Project-Guide.pdf).
-
----
-
 # Complete Project Guide — How Everything Works
 
 ## Contents
